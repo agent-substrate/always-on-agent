@@ -66,6 +66,12 @@ rather than defining its own.
 Nothing here is a patch against Substrate. When an integration needs something
 the control plane does not do, the core change lands upstream first.
 
+## Community
+
+For community information, see the [Agent Substrate community page](https://github.com/agent-substrate/substrate#community).
+
+Participation in the Agent Substrate project is governed by the [CNCF Code of Conduct](https://github.com/cncf/foundation/blob/main/code-of-conduct.md)
+
 ## License
 
 Apache License 2.0. See [`LICENSE`](LICENSE).
